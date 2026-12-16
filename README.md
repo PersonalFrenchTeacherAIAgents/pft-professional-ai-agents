@@ -1,25 +1,61 @@
 # PFT Professional AI Agents
 
-Specialised AI learning environments for professional French and domain-specific communication.
+**Premium French Language Learning for Specialised Professions**
 
-## Collection
+Developed by Quantum Excellium.
 
-**Business · Medical French · Aviation / Cabin Crew · Gastronomy · Fashion & French Chic · Artistic Practice**
+## PFT Signature Collection
 
-## Purpose
+Specialised learning agents designed for professional
+French communication through practical scenarios,
+structured workshops and personalised feedback.
 
-Each agent is designed around a specialised professional context rather than generic conversation.
+| Agent | Professional specialisation |
+|---|---|
+| Sky French AI | Aviation and cabin crew |
+| Business French AI | Business communication and negotiation |
+| Artistic French AI | Art and creative industries |
+| Fashion Chic AI | Fashion and luxury retail |
+| French Gastronomy AI | Gastronomy and hospitality |
 
-Typical capabilities include professional vocabulary, scenario-based practice, interviews and meetings, client/patient/passenger communication, domain-specific exercises, structured correction and learner progression.
+## Professional learning experience
 
-## Important scope
+- Industry-specific French vocabulary
+- Realistic professional communication scenarios
+- Dedicated professional workshops
+- Structured feedback and self-assessment
+- Personalised progress tracking
+- French and English interface
 
-These agents support language learning and professional communication. They do not replace regulated professional advice. Medical French, for example, is a language-training environment and does not provide medical diagnosis or treatment advice.
+## Learning flexibility
 
-## Architecture positioning
+Practice locally after initial installation and activation.
 
-Public documentation describes user value and high-level product structure only. Private prompts, orchestration logic, proprietary source code, internal evaluation systems and protected architectures are not published.
+Learners can practise with AI-generated feedback when
+an AI model is enabled, or use built-in pedagogical
+rules without an AI model.
 
-## Live collection
+## Individual licensing
 
-https://personalfrenchteacher.tech/collection/
+- EUR 2,000 including VAT in France, per agent
+- Individual perpetual licence
+- One-time payment
+- Windows 11 x64
+- Technical support by email
+
+Enterprise, educational institution and distribution
+partnership enquiries are welcome.
+
+## Educational scope
+
+These products support language learning and professional
+communication. They do not replace regulated professional
+advice, qualifications or certifications.
+
+## Discover the collection
+
+- [Official website](https://personalfrenchteacher.com)
+- [Interactive collection](https://personalfrenchteacher.tech/collection/)
+- [Business enquiries](mailto:pft_agents@quantumexcellium.com)
+
+**Quantum Excellium — Proprietary Educational Technologies**
